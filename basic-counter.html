@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic Counter App</title>
+  
+  <!-- Load React -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <!-- Load ReactDOM -->
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <!-- Load Babel compiler to parse JSX -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel">
+    const { useState, useEffect } = React;
+
+    // CounterDisplay Component
+    function CounterDisplay({ name, value }) {
+      let c = "";
+      if (value < 0) c = "Negative";
+      else if (value === 0) c = "";
+      else c = "Positive";
+      
+      return (
+        <div className="counter-display">
+          <h2>{name} : {value}</h2>
+          <h3>{c}</h3>
+        </div>
+      );
+    }
+
+    // CounterButtons Component
+    function CounterButtons({ onIncrement, onDecrement }) {
+      return (
+        <div className="counter-buttons">
+          <button className="i" onClick={onIncrement}>inc</button>
+          <button className="d" onClick={onDecrement}>dec</button>
+        </div>
+      );
+    }
+
+    // Main App Component
+    function App() {
+      const [val, setVal] = useState(0);
+
+      const increment = () => {
+        setVal(val + 1);
+      };
+
+      const decrement = () => {
+        setVal(val - 1);
+      };
+
+      useEffect(() => {
+        if (val < 0) {
+          let timer = setTimeout(() => {
+            console.log("changed");
+            setVal(0);
+          }, 2000);
+          return () => {
+            clearTimeout(timer);
+          };
+        }
+      }, [val]);
+
+      return (
+        <div className="App">
+          <div className="counter">
+            <CounterDisplay name="Counter Value" value={val} />
+            <CounterButtons onIncrement={increment} onDecrement={decrement} />
+          </div>
+        </div>
+      );
+    }
+
+    // Render the App
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+  </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+.search-page {
+  padding-top: 32px;
+}
+
+.search-container {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.search-input-wrapper {
+  position: relative;
+  margin-bottom: 32px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 16px 48px 16px 24px;
+  font-size: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  outline: none;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  font-family: var(--font-family);
+}
+
+.search-input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 12px rgba(252, 128, 25, 0.1);
+}
+
+.search-icon {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+}
+
+.no-results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.no-res-img {
+  width: 200px;
+  opacity: 0.5;
+  margin-bottom: 24px;
+  border-radius: 50%;
+}
+
+.popular-cuisines h3 {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 20px;
+}
+
+.cuisine-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.cuisine-tag {
+  padding: 12px 24px;
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  background-color: var(--bg-main);
+  font-weight: 500;
+  color: var(--text-dark);
+  font-size: 15px;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.cuisine-tag:hover {
+  background-color: var(--bg-light);
+  transform: translateY(-2px);
+  border-color: #d4d5d9;
+}

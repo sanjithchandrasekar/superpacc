@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Manager</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+        .box {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+        }
+        .product {
+            background-color: white;
+            padding: 15px;
+            margin: 10px;
+            border: 1px solid #aaa;
+            display: inline-block;
+            width: 200px;
+            vertical-align: top;
+        }
+        input, select {
+            padding: 5px;
+            margin: 5px;
+        }
+        button {
+            padding: 5px 10px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        .btn-add { background-color: blue; color: white; }
+        .btn-edit { background-color: green; color: white; }
+        .btn-delete { background-color: red; color: white; }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align: center;">🛒 Product Manager</h1>
+
+    <!-- Add Product Box -->
+    <div class="box">
+        <input type="text" id="nameInput" placeholder="Name">
+        <input type="number" id="priceInput" placeholder="Price">
+        
+        <select id="categoryInput">
+            <option>Electronics</option>
+            <option>Clothing</option>
+            <option>Food</option>
+        </select>
+        
+        <input type="checkbox" id="stockInput"> In Stock
+        
+        <button id="addBtn" class="btn-add" onclick="addProduct()">Add Product</button>
+    </div>
+
+    <!-- Filter and Sort Box -->
+    <div class="box">
+        <input type="text" id="searchInput" placeholder="Search product..." onkeyup="searchProduct()">
+        
+        <select id="filterCategory" onchange="filterProduct()">
+            <option>All</option>
+            <option>Electronics</option>
+            <option>Clothing</option>
+            <option>Food</option>
+            <option>Furniture</option>
+            <option>Mobile</option>
+        </select>
+        
+        <button onclick="sortAscending()" class="btn-add">Price &uarr;</button>
+        <button onclick="sortDescending()" class="btn-add">Price &darr;</button>
+    </div>
+
+    <h3 id="totalValue">Total Value: ₹0</h3>
+
+    <!-- Products Container -->
+    <div id="productContainer">
+        <!-- Products will be shown here by JavaScript -->
+    </div>
+
+    <script src="task4script.js"></script>
+</body>
+</html>

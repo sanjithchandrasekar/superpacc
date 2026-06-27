@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Flexbox Practice</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial;
+      }
+
+      /* ===== TASK 1: NAVBAR ===== */
+      .navbar {
+        background: #333;
+        color: white;
+        padding: 15px;
+
+        /* Apply Flexbox here */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-weight: bold;
+      }
+
+      .menu {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+
+        /* Apply Flexbox here */
+        display: flex;
+      }
+
+      .menu li {
+        margin: 0 10px;
+      }
+
+      /* ===== TASK 2: CARDS ===== */
+      .card-container {
+        padding: 20px;
+
+        /* Apply Flexbox here */
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .card {
+        background: lightgray;
+        padding: 20px;
+        margin: 10px;
+
+        /* Make equal width */
+        flex: 1;
+        text-align: center;
+      }
+
+      /* ===== TASK 3: CENTER BOX ===== */
+      .center-container {
+        height: 300px;
+        background: #f4f4f4;
+
+        /* Apply Flexbox here */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .box {
+        width: 100px;
+        height: 100px;
+        background: blue;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <div class="navbar">
+      <div class="logo">MyLogo</div>
+
+      <ul class="menu">
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <!-- ===== CARDS ===== -->
+    <div class="card-container">
+      <div class="card">Card 1</div>
+      <div class="card">Card 2</div>
+      <div class="card">Card 3</div>
+    </div>
+    <!-- ===== CENTER BOX ===== -->
+    <div class="center-container">
+      <div class="box"></div>
+    </div>
+  </body>
+</html>
+<!--Task Overview
+Task 1: Navbar Layout
+
+Create a navbar like:
+
+Logo        Home  About  Contact
+
+Requirements:
+
+Use Flexbox
+Space between logo and menu
+Align items center vertically
+Task 2: Card Layout
+
+Create 3 cards in a row:
+
+Equal width
+Proper spacing
+Center text inside cards
+Task 3: Center a Box
+
+Perfectly center a box horizontally + vertically -->

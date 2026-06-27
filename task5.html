@@ -1,0 +1,110 @@
+<html>
+    <head>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            
+            .container {
+                max-width: 1000px;
+                margin: 0 auto;
+            }
+            .search-box {
+                background: white;
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+                margin-bottom: 30px;
+                text-align: center;
+            }
+            .search-box h1 {
+                margin-bottom: 20px;
+                color: #333;
+            }
+            .input-group {
+                display: flex;
+                gap: 10px;
+                justify-content: center;
+                flex-wrap: wrap;
+                margin-bottom: 15px;
+            }
+            input {
+                padding: 10px 15px;
+                border: 2px solid black;
+                border-radius: 5px;
+                font-size: 16px;
+                width: 100px;
+            }
+            input:focus {
+                outline: none;
+                border-color: black;
+            }
+            button {
+                padding: 10px 30px;
+                background: linear-gradient(135deg, black 0%, balck 100%);
+                color:black;
+                border: none;
+                border-radius: 5px;
+                font-size: 16px;
+                cursor: pointer;
+                transition: 0.3s;
+            }
+            button:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            }
+            .cards-container {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 20px;
+            }
+            .card {
+                background: white;
+                border-radius: 10px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+                padding: 20px;
+                transition: 0.3s;
+            }
+            .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            }
+            .card h2 {
+                color: black;
+                margin-bottom: 10px;
+            }
+            .card p {
+                color: #666;
+                margin: 8px 0;
+                font-size: 14px;
+            }
+            .card strong {
+                color: #333;
+            }
+            .error {
+                color: #e74c3c;
+                text-align: center;
+                padding: 15px;
+                background: #fadbd8;
+                border-radius: 5px;
+                margin: 10px 0;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="search-box">
+                <h1> User Finder</h1>
+                <div class="input-group">
+                    <input type="number" id="userId1" placeholder="User ID 1" min="1" max="10">
+                    <button onclick="findUsers()">Search Users</button>
+                </div>
+                <div id="error"></div>
+            </div>
+            <div class="cards-container" id="cardsContainer"></div>
+        </div>
+        <script src="d6.js"></script>
+    </body>
+</html>

@@ -1,0 +1,141 @@
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item-info {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.veg-indicator {
+  width: 16px;
+  height: 16px;
+  border: 1px solid;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.veg-indicator.veg {
+  border-color: #0f8a65;
+}
+
+.veg-indicator.veg .dot {
+  background-color: #0f8a65;
+}
+
+.veg-indicator.non-veg {
+  border-color: #e43b4f;
+}
+
+.veg-indicator.non-veg .dot {
+  background-color: #e43b4f;
+}
+
+.veg-indicator .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.item-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.item-price {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+}
+
+.item-description {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.menu-item-image-container {
+  position: relative;
+  width: 140px;
+  height: 144px;
+  border-radius: var(--border-radius);
+}
+
+.item-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+}
+
+.add-btn-wrapper {
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 36px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.add-btn {
+  width: 100%;
+  height: 100%;
+  color: #1ba672;
+  font-weight: 700;
+  font-size: 16px;
+  transition: background-color 0.2s ease;
+}
+
+.add-btn:hover {
+  background-color: var(--bg-light);
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  color: #1ba672;
+  font-weight: 600;
+}
+
+.qty-btn {
+  width: 32px;
+  height: 100%;
+  color: inherit;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qty-btn:hover {
+  background-color: var(--bg-light);
+}
+
+.qty-count {
+  font-size: 14px;
+}

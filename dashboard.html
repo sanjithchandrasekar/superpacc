@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            background-color: #ffffff;
+            gap: 10px;
+        }
+
+        header {
+            background-color: #1b2438;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        .search-bar {
+            padding: 8px 12px;
+            border-radius: 4px;
+            border: none;
+            width: 250px;
+        }
+
+        .container {
+            display: flex;
+            flex: 1;
+            gap: 10px;
+            overflow: hidden;
+        }
+
+        aside {
+            background-color: #1b2438;
+            width: 200px;
+            padding: 20px;
+            color: white;
+        }
+
+        aside ul {
+            list-style: none;
+        }
+
+        aside li {
+            margin-bottom: 20px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        aside li:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            flex: 1;
+            background-color: #f2f5fa;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .card {
+            background-color: white;
+            border: 1px solid #e6e6e6;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .span-2-col {
+            grid-column: span 2;
+        }
+
+        .span-2-row {
+            grid-row: span 2;
+        }
+
+        .button-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .button-grid button {
+            background-color: #e4e9f2;
+            border: none;
+            border-radius: 4px;
+            font-size: 14px;
+            cursor: pointer;
+            padding: 15px;
+        }
+
+        .button-grid button:hover {
+            background-color: #d1d8e0;
+        }
+
+        footer {
+            background-color: #1b2438;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dashboard</h1>
+        <input type="text" class="search-bar" placeholder="Search...">
+    </header>
+
+    <div class="container">
+        <aside>
+            <ul>
+                <li>Home</li>
+                <li>Analytics</li>
+                <li>Projects</li>
+                <li>Messages</li>
+                <li>Settings</li>
+            </ul>
+        </aside>
+
+        <main>
+            <div class="grid-container">
+                <div class="card">Card 1</div>
+                <div class="card span-2-col">Wide Card</div>
+                <div class="card span-2-row">Tall Card</div>
+                
+                <div class="card button-grid">
+                    <button>A</button>
+                    <button>B</button>
+                    <button>C</button>
+                    <button>D</button>
+                </div>
+                <div class="card">Card 5</div>
+                <div class="card">Card 6</div>
+                
+                <div class="card span-2-col">Another Wide Card</div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        &copy; 2026 Dashboard
+    </footer>
+
+</body>
+</html>
